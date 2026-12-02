@@ -1,0 +1,102 @@
+# antlion: a GRUB Steam theme for 1080p displays
+# Licensed under MIT
+
+title-text: ""
+message-color: "#dcdedf"
+message-bg-color: "#0a0f15"
+message-font: "Noto Sans Regular 28"
+desktop-color: "#0a0f15"
+desktop-image: "background.png"
+desktop-image-scale-method: "crop"
+desktop-image-h-align: "center"
+desktop-image-v-align: "top"
+terminal-left: "0"
+terminal-top: "0"
+terminal-width: "100%"
+terminal-height: "100%"
+terminal-border: "0"
+terminal-font: "Noto Sans Regular 28"
+
+# The two legends at the base for addtl options such as terminal access
++ image {
+	left = 42
+	top = 100%-80
+	width = 420
+	height = 80
+	file = "legend-left.png"
+}
++ image {
+	left = 100%-433
+	top = 100%-80
+	width = 392
+	height = 80
+	file = "legend-right.png"
+}
+
+# Bottom bit
++ image {
+	left = 0
+	top = 100%-80
+	width = 100%
+	height = 80
+	file = "footer.png"
+}
+
+# Logo at the top, centered (269 wide, so half of it is 134)
++ image {
+	left = 50%-134
+	top = 76
+	width = 269
+	height = 64
+	file = "steam.png"
+}
+
+# Boot menu logo at the top, emulating Steam's tab style
++ image {
+	left = 55
+	top = 76
+	width = 260
+	height = 64
+	file = "tab.png"
+}
+
+# Progress bar, which uses multiple images to create a pill graphic which fills over time
++ progress_bar {
+	id = "__timeout__"
+	left = 331
+	top = 76
+	width = 300
+	height = 64
+	font = "Noto Sans Bold 26"
+	text_color = "#ffffff"
+	text = "STARTING IN %d"
+	bar_style = "pill_*.png"
+	highlight_style = "pillhl_*.png"
+	highlight_overlay = true
+}
+
+# All our boot options will use this stuff
++ boot_menu {
+	left = 55
+	top = 200
+	width = 100%-110
+	height = 100%-310
+	item_font = "Noto Sans Regular 27"
+	selected_item_font = "Noto Sans Regular 27"
+	item_color = "#b8bcbf"
+	selected_item_color = "#ffffff"
+	item_height = 52
+	item_padding = 0
+	item_spacing = 207
+	icon_width = 900
+	icon_height = 344
+	item_icon_space = -847
+	item_pixmap_style = "item_*.png"
+	selected_item_pixmap_style = "select_*.png"
+	scrollbar = true
+	scrollbar_slice = center
+	scrollbar_width = 16
+	scrollbar_left_pad = 16
+	scrollbar_frame = "scroll_frame_*.png"
+	scrollbar_thumb = "scroll_thumb_*.png"
+}
